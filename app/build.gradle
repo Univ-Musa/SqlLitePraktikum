@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace 'com.example.sqllite'
+    namespace 'com.example.sqlite'
     compileSdk {
         version = release(37)
     }

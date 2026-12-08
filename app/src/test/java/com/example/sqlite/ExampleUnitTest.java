@@ -1,4 +1,4 @@
-package com.example.sqllite;
+package com.example.sqlite;
 
 import org.junit.Test;
 
